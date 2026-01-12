@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.font-open-sans {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+nav {
+    max-width: 1140px;
+    width: 71%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #FFF8F3;
+    background: url(../images/1.png), url(../images/header_bg.png), #FFF8F3;
+    background-position: 23px 38px, bottom right;
+    padding-top: 35px;
+    background-repeat: no-repeat;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 51px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #474747;
+    font-size: 20px;
+    font-family: open sans, sans-serif;
+}
+
+.button {
+    background-color: #FD6E0A;
+    color: #FFFFFF;
+    padding: 18px 35px;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.logo h2 {
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 47px 38px 0 230px;
+}
+
+.banner-content {
+    height: 356px;
+    width: 585px;
+}
+
+.banner-img {
+    width: 600px;
+    vertical-align: middle;
+}
+
+#about {
+    margin-top: 140px;
+}
+
+.container {
+    width: 71%;
+    max-width: 1140px;
+    background-color: #FFF8F3;
+    border-radius: 10px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 131px 156px;
+}
+
+.about-heading {
+    width: 827px;
+    align-items: justify;
+}
+
+.about-heading h2 {
+    margin-bottom: 30px;
+    color: #181818;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.about-heading p {
+    color: #757575;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.about-info {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.card p {
+    color: #757575;
+    font-size: 20px;
+}
+
+.card h4 {
+    color: #474747;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.container {
+    margin-top: 10px;
+}
+
+.container2 {
+    margin: 0 auto;
+    max-width: 1140px;
+    text-align: center;
+    padding: 131px 156px;
+}
+
+.do1 p {
+    width: 827px;
+    text-align: center;
+    font-size: 18px;
+    color: #757575;
+    margin-bottom: 20px;
+}
+
+.do1 h2 {
+    margin-bottom: 14px;
+}
+
+.container-box {
+    margin-top: 25px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    text-align: left;
+    max-width: 1140px;
+}
+
+.box {
+    border: 1px solid white;
+    border-radius: 10px;
+    font-size: 16px;
+    width: 267px;
+    padding: 10px;
+}
+
+.box p {
+    font-size: 16px;
+    color: #757575;
+    line-height: 28px;
+    font-family: "Open Sans", sans-serif;
+}
+
+.section-heading {
+    text-align: center;
+}
+
+#resume {
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.resume-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px
+}
+
+#resume-card {
+    width: 175px;
+}
+
+.resume-card p {
+    margin-bottom: 15px;
+}
+
+.card-title {
+    margin-bottom: 12px;
+    margin-top: 12px;
+}
+
+.btn2 {
+    background-color: #FD6E0A;
+    color: #FFFFFF;
+    padding: 8px 10px 8px 10px;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+}
+
+footer {
+    margin-top: 45px;
+    background-color: #FFF8F3;
+    padding: 50px;
+}
+
+.ft-conatainer {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1140px;
+    align-items: center;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 13px;
+    margin-top: 10px;
+}
+
+input {
+    height: 50px;
+    width: 461px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+textarea {
+    width: 461px;
+    height: 80px;
+    margin-bottom: 10px;
+}
+
+.btn3 {
+    background-color: #FD6E0A;
+    color: #FFFFFF;
+    padding: 8px 14px 8px 14px;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.u-btn {
+    border: 1px solid #FD6E0A;
+    background-color: transparent;
+    color: #FD6E0A;
+    padding: 18px 35px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.f-btn {
+    display: flex;
+    gap: 30px;
+}
